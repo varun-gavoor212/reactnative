@@ -30,7 +30,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# Environment config overrides (if you want to allow local overrides)
+config/env.*.local.js
 
 # typescript
 *.tsbuildinfo
